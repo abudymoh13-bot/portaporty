@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Abdulmelik Mohammed — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="port.css"/>
+</head>
+<body>
+
+<!-- CURSOR -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="#">AM</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow reveal">Portfolio · Developer · Creator</div>
+    <h1 class="hero-name reveal reveal-delay-1">
+      <span class="line1">Abdulmelik</span>
+      <span class="line2">Mohammed</span>
+    </h1>
+    <p class="hero-sub reveal reveal-delay-2">
+      Building purposeful digital experiences — from elegant interfaces to scalable systems. I turn ideas into products that matter.
+    </p>
+    <div class="hero-cta reveal reveal-delay-3">
+      <a class="btn btn-primary" href="#projects">View My Work</a>
+      <a class="btn btn-outline" href="#contact">Get In Touch</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="hero-scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-tag reveal">Who I Am</div>
+  <h2 class="section-title reveal">Crafting Code.<br>Solving Problems.</h2>
+  <div class="divider reveal"></div>
+  <div class="about-grid">
+    <div class="about-text reveal">
+      <p>
+        I'm Abdulmelik Mohammed, a passionate developer and creative technologist. I believe great software is born at the intersection of technical precision and human-centered design — and I work every day to build at that intersection.
+      </p>
+      <p>
+        With experience spanning front-end interfaces, back-end architectures, and everything in between, I approach every project with curiosity, discipline, and a commitment to quality. Whether I'm writing clean code or sketching a new product concept, I bring the same level of care.
+      </p>
+      <p>
+        When I'm not coding, I'm exploring new technologies, collaborating with driven people, and continuously pushing the boundaries of what's possible.
+      </p>
+      <div class="skills-wrap">
+        <div class="skills-label">Technologies I work with</div>
+        <div class="skills-list">
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">React</span>
+          <span class="skill-tag">Node.js</span>
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">HTML &amp; CSS</span>
+          <span class="skill-tag">SQL</span>
+          <span class="skill-tag">Git</span>
+          <span class="skill-tag">REST APIs</span>
+          <span class="skill-tag">UI/UX</span>
+        </div>
+      </div>
+    </div>
+    <div class="about-stats reveal reveal-delay-1">
+      <div class="stat-card">
+        <div class="stat-num" data-count="3">0</div>
+        <div class="stat-label">Years of experience</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" data-count="12">0</div>
+        <div class="stat-label">Projects completed</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" data-count="8">0</div>
+        <div class="stat-label">Happy clients</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" data-count="100">0</div>
+        <div class="stat-label">Commitment (always %)</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="projects-header">
+    <div>
+      <div class="section-tag reveal">What I've Built</div>
+      <h2 class="section-title reveal">Projects</h2>
+      <div class="divider reveal"></div>
+    </div>
+    <button class="btn btn-outline reveal" onclick="openModal()">+ Add Project</button>
+  </div>
+
+  <div class="projects-grid" id="projectsGrid">
+    <!-- Projects are rendered dynamically by script.js -->
+  </div>
+
+  <div class="add-project-card reveal" onclick="openModal()">
+    <div class="add-icon">＋</div>
+    <div class="add-text">Add a new project to your portfolio</div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-tag reveal">Let's Work Together</div>
+  <h2 class="section-title reveal">Have an Idea?<br>Let's Build It.</h2>
+  <div class="divider reveal"></div>
+  <p class="reveal">I'm open to freelance projects, collaborations, and full-time opportunities. Reach out and let's create something great.</p>
+  <div class="contact-links reveal">
+    <a class="contact-link" href="mailto:abdulmelik@example.com">
+      <span>✉</span> Email Me
+    </a>
+    <a class="contact-link" href="#" target="_blank">
+      <span>in</span> LinkedIn
+    </a>
+    <a class="contact-link" href="#" target="_blank">
+      <span>⌥</span> GitHub
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <span class="footer-logo">AM</span>
+  <p>© 2025 Abdulmelik Mohammed. All rights reserved.</p>
+  <p>Built with purpose.</p>
+</footer>
+
+<!-- ADD PROJECT MODAL -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <h3>Add New Project</h3>
+    <label>Project Title</label>
+    <input type="text" id="projTitle" placeholder="e.g. E-Commerce Platform"/>
+    <label>Description</label>
+    <textarea id="projDesc" placeholder="What did you build and why?"></textarea>
+    <label>Technologies (comma-separated)</label>
+    <input type="text" id="projTags" placeholder="React, Node.js, MongoDB"/>
+    <label>Project Link (optional)</label>
+    <input type="url" id="projLink" placeholder="https://..."/>
+    <div class="modal-actions">
+      <button class="btn btn-outline" onclick="closeModal()" style="padding:10px 24px;font-size:.72rem;">Cancel</button>
+      <button class="btn btn-primary" onclick="addProject()" style="padding:10px 24px;font-size:.72rem;">Add Project</button>
+    </div>
+  </div>
+</div>
+
+<script src="port.js"></script>
+</body>
+</html>
